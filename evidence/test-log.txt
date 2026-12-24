@@ -1,0 +1,21 @@
+Python 3.12.3
+T01 Normal input | input/practice-data.csv
+  expected: valid=True; records=24; errors=[]
+  observed: valid=True; records=24; errors=[]
+  input unchanged: True
+  PASS
+T02 Empty input | tests/data/synthetic_empty.csv
+  expected: valid=False; records=0; errors=['empty file or wrong header']
+  observed: valid=False; records=0; errors=['empty file or wrong header']
+  input unchanged: True
+  PASS
+T02b Missing value | tests/data/synthetic_missing_value.csv
+  expected: valid=False; records=1; errors=['value: missing']
+  observed: valid=False; records=1; errors=['value: missing']
+  input unchanged: True
+  PASS
+T03 Constraint violation | tests/data/synthetic_out_of_range.csv
+  expected: valid=False; records=1; errors=['value: outside 0-100']
+  observed: valid=False; records=1; errors=['value: outside 0-100']
+  input unchanged: True
+  PASS

@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,valid=True; records=24; errors=[],valid=True; records=24; errors=[],PASS,evidence/test-log.txt
+T02,Empty input,valid=False; records=0; errors=['empty file or wrong header'],valid=False; records=0; errors=['empty file or wrong header'],PASS,evidence/test-log.txt
+T02b,Missing value,valid=False; records=1; errors=['value: missing'],valid=False; records=1; errors=['value: missing'],PASS,evidence/test-log.txt
+T03,Constraint violation,valid=False; records=1; errors=['value: outside 0-100'],valid=False; records=1; errors=['value: outside 0-100'],PASS,evidence/test-log.txt

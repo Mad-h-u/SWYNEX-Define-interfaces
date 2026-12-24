@@ -1,0 +1,151 @@
+{
+  "file": "input/practice-data.csv",
+  "valid": true,
+  "file_errors": [],
+  "records": [
+    {
+      "sample_id": "SAMPLE-0001",
+      "errors": [],
+      "unit": "V",
+      "above_threshold": false
+    },
+    {
+      "sample_id": "SAMPLE-0002",
+      "errors": [],
+      "unit": "A",
+      "above_threshold": false
+    },
+    {
+      "sample_id": "SAMPLE-0003",
+      "errors": [],
+      "unit": "degC",
+      "above_threshold": true
+    },
+    {
+      "sample_id": "SAMPLE-0004",
+      "errors": [],
+      "unit": "V",
+      "above_threshold": true
+    },
+    {
+      "sample_id": "SAMPLE-0005",
+      "errors": [],
+      "unit": "degC",
+      "above_threshold": false
+    },
+    {
+      "sample_id": "SAMPLE-0006",
+      "errors": [],
+      "unit": "degC",
+      "above_threshold": false
+    },
+    {
+      "sample_id": "SAMPLE-0007",
+      "errors": [],
+      "unit": "degC",
+      "above_threshold": true
+    },
+    {
+      "sample_id": "SAMPLE-0008",
+      "errors": [],
+      "unit": "A",
+      "above_threshold": true
+    },
+    {
+      "sample_id": "SAMPLE-0009",
+      "errors": [],
+      "unit": "V",
+      "above_threshold": true
+    },
+    {
+      "sample_id": "SAMPLE-0010",
+      "errors": [],
+      "unit": "A",
+      "above_threshold": false
+    },
+    {
+      "sample_id": "SAMPLE-0011",
+      "errors": [],
+      "unit": "V",
+      "above_threshold": false
+    },
+    {
+      "sample_id": "SAMPLE-0012",
+      "errors": [],
+      "unit": "V",
+      "above_threshold": true
+    },
+    {
+      "sample_id": "SAMPLE-0013",
+      "errors": [],
+      "unit": "A",
+      "above_threshold": false
+    },
+    {
+      "sample_id": "SAMPLE-0014",
+      "errors": [],
+      "unit": "V",
+      "above_threshold": true
+    },
+    {
+      "sample_id": "SAMPLE-0015",
+      "errors": [],
+      "unit": "degC",
+      "above_threshold": true
+    },
+    {
+      "sample_id": "SAMPLE-0016",
+      "errors": [],
+      "unit": "V",
+      "above_threshold": false
+    },
+    {
+      "sample_id": "SAMPLE-0017",
+      "errors": [],
+      "unit": "degC",
+      "above_threshold": false
+    },
+    {
+      "sample_id": "SAMPLE-0018",
+      "errors": [],
+      "unit": "A",
+      "above_threshold": true
+    },
+    {
+      "sample_id": "SAMPLE-0019",
+      "errors": [],
+      "unit": "degC",
+      "above_threshold": true
+    },
+    {
+      "sample_id": "SAMPLE-0020",
+      "errors": [],
+      "unit": "V",
+      "above_threshold": false
+    },
+    {
+      "sample_id": "SAMPLE-0021",
+      "errors": [],
+      "unit": "degC",
+      "above_threshold": true
+    },
+    {
+      "sample_id": "SAMPLE-0022",
+      "errors": [],
+      "unit": "A",
+      "above_threshold": false
+    },
+    {
+      "sample_id": "SAMPLE-0023",
+      "errors": [],
+      "unit": "A",
+      "above_threshold": true
+    },
+    {
+      "sample_id": "SAMPLE-0024",
+      "errors": [],
+      "unit": "degC",
+      "above_threshold": true
+    }
+  ]
+}
